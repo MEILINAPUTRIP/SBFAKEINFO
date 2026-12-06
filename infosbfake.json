@@ -1,9 +1,9 @@
 {
-  "enabled": false,
+  "enabled": true,
   "notice_id": "notice_001",
   "category": "SYSTEM ALERT",
-  "title": "Peringatan Suspend & Putus Mitra",
-  "message": "Mohon gunakan fitur SBOYZ secara bijak untuk menjaga keamanan akun masing-masing.",
+  "title": "Himbauan Penggunaan Fitur Sortir",
+  "message": "Kami menghimbau seluruh pengguna untuk tidak menggunakan fitur sortir secara berlebihan. Mengingat kita sedang memasuki penghujung tahun, harap lebih berhati-hati dalam penggunaannya. Perlu diingat, gebrakan di akhir tahun itu nyata. Gunakan SBOYZ secara bijak dan tetap utamakan keamanan akun masing-masing. Terima kasih atas perhatian dan kerja samanya.",
   "content": "PERHATIAN UNTUK SELURUH PENGGUNA SBOYZ",
   "action_text": "SAYA MENGERTI",
   "close_text": "TUTUP",
