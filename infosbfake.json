@@ -1,11 +1,11 @@
 {
-  "enabled": false,
+  "enabled": true,
   "notice_id": "notice_001",
   "category": "SYSTEM ALERT",
-  "title": "Himbauan Penggunaan Fitur Sortir",
-  "message": "Kami menghimbau seluruh pengguna untuk tidak menggunakan fitur sortir secara berlebihan. Mengingat kita sedang memasuki penghujung tahun, harap lebih berhati-hati dalam penggunaannya. Perlu diingat, gebrakan di akhir tahun itu nyata. Gunakan SBOYZ secara bijak dan tetap utamakan keamanan akun masing-masing. Terima kasih atas perhatian dan kerja samanya.",
+  "title": "Himbauan Token & Spot",
+  "message": "HIMBAUAN UNTUK SELURUH PENGGUNA SBOYZ\n\nApabila token sering blank atau Spot tidak tampil, kakak dapat mengambil token melalui fitur Token Taker yang sudah disediakan.\n\nPerlu diingat, pastikan aplikasi Grab CS / Token Taker diinstal melalui installer resmi yang telah kami sediakan.\n\nTerima kasih atas perhatian dan kerja samanya.\n\nSBOYZGRABMODZ",
   "content": "PERHATIAN UNTUK SELURUH PENGGUNA SBOYZ",
   "action_text": "SAYA MENGERTI",
   "close_text": "TUTUP",
-  "show_once": false
+  "show_once": true
 }
