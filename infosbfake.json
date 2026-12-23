@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "notice_id": "notice_001",
   "category": "SYSTEM ALERT",
   "title": "Himbauan Token & Spot",
@@ -7,5 +7,5 @@
   "content": "PERHATIAN UNTUK SELURUH PENGGUNA SBOYZ",
   "action_text": "SAYA MENGERTI",
   "close_text": "TUTUP",
-  "show_once": true
+  "show_once": false
 }
